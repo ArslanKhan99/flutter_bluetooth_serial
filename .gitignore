@@ -17,7 +17,6 @@
 .idea/
 
 # Visual Studio Code related
-.vscode/
 
 # Flutter/Dart/Pub related
 **/doc/api/
@@ -85,3 +84,5 @@ pubspec.lock
 
 # Scripts
 # None at the moment
+config.bat
+node_modules
